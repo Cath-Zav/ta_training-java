@@ -1,4 +1,6 @@
 package epam.com.saucedemo.driver;
 
-public class Browser {
+public enum Browser {
+    CHROME,
+    FIREFOX
 }

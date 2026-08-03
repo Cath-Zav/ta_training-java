@@ -1,21 +1,15 @@
 package epam.com.saucedemo.pages;
 
+import epam.com.saucedemo.config.ConfigReader;
+import epam.com.saucedemo.driver.DriverManager;
 import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
-import java.sql.DriverManager;
 import java.time.Duration;
 
 public abstract class BasePage {
-    protected WebDriver driver;
-    protected WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-
-    public BasePage() {
-        driver = DriverManager.getDriver();
-    }
 
     protected WebElement find(By locator) {
         return waitUntilVisible(locator);
@@ -40,7 +34,11 @@ public abstract class BasePage {
     }
 
     protected WebElement waitUntilVisible(By locator) {
-        return wait.until(
-                ExpectedConditions.visibilityOfElementLocated(locator));
+        return new WebDriverWait(
+                DriverManager.getDriver(),
+                Duration.ofSeconds(Integer.parseInt(
+                        ConfigReader.get("timeout"))))
+                .until(
+                        ExpectedConditions.visibilityOfElementLocated(locator));
     }
 }

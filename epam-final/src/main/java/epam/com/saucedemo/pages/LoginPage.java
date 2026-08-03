@@ -1,5 +1,6 @@
 package epam.com.saucedemo.pages;
 
+import epam.com.saucedemo.config.ConfigReader;
 import org.openqa.selenium.By;
 
 public class LoginPage extends BasePage {
@@ -35,8 +36,7 @@ public class LoginPage extends BasePage {
 
     public InventoryPage login() {
         return login(
-                ConfigReader.getUsername(),
-                ConfigReader.getPassword()
-        );
+                ConfigReader.get("username"),
+                ConfigReader.get("password"));
     }
 }

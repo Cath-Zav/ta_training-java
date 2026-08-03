@@ -1,11 +1,10 @@
 package epam.com.saucedemo.tests;
 
 import epam.com.saucedemo.config.ConfigReader;
-import epam.com.saucedemo.enums.Browser;
+import epam.com.saucedemo.driver.Browser;
+import epam.com.saucedemo.driver.DriverManager;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
-
-import java.sql.DriverManager;
 
 public abstract class BaseTest {
 

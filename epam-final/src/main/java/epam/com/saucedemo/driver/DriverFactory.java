@@ -7,9 +7,6 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.firefox.FirefoxOptions;
 
-import static epam.com.saucedemo.enums.Browser.CHROME;
-import static epam.com.saucedemo.enums.Browser.FIREFOX;
-
 public class DriverFactory {
     public static WebDriver createDriver(Browser browser) {
         switch(browser) {
