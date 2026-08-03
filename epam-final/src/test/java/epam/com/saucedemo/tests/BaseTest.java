@@ -5,7 +5,10 @@ import epam.com.saucedemo.driver.Browser;
 import epam.com.saucedemo.driver.DriverManager;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import epam.com.saucedemo.listeners.TestListener;
+import org.junit.jupiter.api.extension.ExtendWith;
 
+@ExtendWith(TestListener.class)
 public abstract class BaseTest {
 
     @BeforeEach

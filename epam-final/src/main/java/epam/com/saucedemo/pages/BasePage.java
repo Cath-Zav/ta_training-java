@@ -8,6 +8,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
+import java.util.List;
 
 public abstract class BasePage {
 
@@ -31,6 +32,10 @@ public abstract class BasePage {
 
     protected boolean isDisplayed(By locator) {
         return find(locator).isDisplayed();
+    }
+
+    protected List<WebElement> findAll(By locator) {
+        return DriverManager.getDriver().findElements(locator);
     }
 
     protected WebElement waitUntilVisible(By locator) {
