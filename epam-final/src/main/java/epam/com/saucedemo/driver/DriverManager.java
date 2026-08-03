@@ -2,10 +2,10 @@ package epam.com.saucedemo.driver;
 
 import org.openqa.selenium.WebDriver;
 
-public final class DriveManager {
+public final class DriverManager {
     private static final ThreadLocal<WebDriver> driver = new ThreadLocal<>();
 
-    private DriveManager() {
+    private DriverManager() {
     }
 
     public static void createDriver(Browser browser) {

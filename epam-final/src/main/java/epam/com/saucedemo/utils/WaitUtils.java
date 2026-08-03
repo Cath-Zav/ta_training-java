@@ -1,4 +1,4 @@
 package epam.com.saucedemo.utils;
 
-public class Wait {
+public class WaitUtils {
 }
